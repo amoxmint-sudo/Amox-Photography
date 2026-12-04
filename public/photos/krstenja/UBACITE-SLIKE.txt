@@ -1,0 +1,3 @@
+U ovaj folder ubacite fotografije za kategoriju: Krštenja (krstenja).
+Podržani formati: .jpg, .jpeg, .png, .webp, .avif
+Napomena: Ovaj tekstualni fajl se automatski ignoriše i služi samo da bi prazan folder bio vidljiv.

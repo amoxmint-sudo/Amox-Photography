@@ -28,6 +28,11 @@ export function Footer({ lang, onNavigate }: FooterProps) {
         src={`https://widget.senja.io/widget/${FOOTER_SENJA_WIDGET_ID}/platform.js`}
         strategy="afterInteractive"
       />
+      <Script
+        id="grwapi-review-widget"
+        src="https://grwapi.net/widget.min.js"
+        strategy="afterInteractive"
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12 pb-12 border-b border-[#E0D7CB]">
           {/* Brand & Editorial Territory */}
@@ -90,6 +95,13 @@ export function Footer({ lang, onNavigate }: FooterProps) {
                 className="text-left hover:text-[#211B17] hover:translate-x-0.5 transition-all duration-200"
               >
                 {t.nav.portraits}
+              </button>
+              <button
+                type="button"
+                onClick={() => onNavigate('studio')}
+                className="text-left hover:text-[#211B17] hover:translate-x-0.5 transition-all duration-200"
+              >
+                {t.nav.studio}
               </button>
               <button
                 type="button"
@@ -235,6 +247,15 @@ export function Footer({ lang, onNavigate }: FooterProps) {
               data-id={FOOTER_SENJA_WIDGET_ID}
               data-mode="shadow"
               data-lazyload="false"
+            />
+
+            {/* Google review widget below Senja widget */}
+            <div
+              className="review-widget_net block w-full max-w-full overflow-hidden"
+              data-uuid="acd940d2-66db-44f6-ab2b-bf1b0e357409"
+              data-template="2"
+              data-lang="en"
+              data-theme="light"
             />
           </EditorialReveal>
         </div>

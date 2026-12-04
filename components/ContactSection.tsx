@@ -149,6 +149,11 @@ export function ContactSection({
         src={`https://widget.senja.io/widget/${CONTACT_SENJA_WIDGET_ID}/platform.js`}
         strategy="afterInteractive"
       />
+      <Script
+        id="grwapi-review-widget"
+        src="https://grwapi.net/widget.min.js"
+        strategy="afterInteractive"
+      />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -483,7 +488,7 @@ export function ContactSection({
             )}
           </EditorialReveal>
 
-          {/* Right Column: Direct Info, Social, Pic-Time & Senja */}
+          {/* Right Column: Direct Info, Social, Pic-Time, Senja & Google Reviews */}
           <div className="lg:col-span-5 flex flex-col justify-between gap-8 lg:gap-6">
             {/* Direct details */}
             <EditorialReveal
@@ -550,8 +555,8 @@ export function ContactSection({
 
               <p className="text-xs text-[#6E645A] leading-relaxed mb-4">
                 {lang === 'sr'
-                  ? 'Već ste klijent AMOX Photography? Pristupite svojoj zaštićenoj online galeriji u visokoj rezoluciji putem Pic-Time platforme.'
-                  : 'Already an AMOX Photography client? Access your secure high-resolution online gallery directly on the Pic-Time portal.'}
+                  ? 'Već ste klijent AMOX Photography? Pristupite svojoj zaštićenoj online galeriji u visokoj rezoluciji putem našeg klijentskog portala (galerija.amoxphotography.com).'
+                  : 'Already an AMOX Photography client? Access your secure high-resolution online gallery directly via our client portal (galerija.amoxphotography.com).'}
               </p>
 
               <a
@@ -607,11 +612,11 @@ export function ContactSection({
               </div>
             </EditorialReveal>
 
-            {/* Senja client review panel */}
+            {/* Senja & Google review widgets panel */}
             <EditorialReveal
               variant="card"
               delay={0.36}
-              className="bg-white p-6 sm:p-8 border border-[#EAE3D9] hover:border-[#D5CCC0] transition-colors duration-300 lg:flex-1 flex flex-col justify-center overflow-hidden"
+              className="bg-white p-6 sm:p-8 border border-[#EAE3D9] hover:border-[#D5CCC0] transition-colors duration-300 lg:flex-1 flex flex-col justify-center gap-6 overflow-hidden"
             >
               <div
                 className="senja-embed block w-full max-w-full"
@@ -619,6 +624,15 @@ export function ContactSection({
                 data-mode="shadow"
                 data-lazyload="false"
               />
+              <div className="border-t border-[#EAE3D9] pt-5 w-full max-w-full">
+                <div
+                  className="review-widget_net block w-full max-w-full"
+                  data-uuid="acd940d2-66db-44f6-ab2b-bf1b0e357409"
+                  data-template="10"
+                  data-lang="en"
+                  data-theme="light"
+                />
+              </div>
             </EditorialReveal>
           </div>
         </div>

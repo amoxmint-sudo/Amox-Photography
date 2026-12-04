@@ -63,8 +63,8 @@ export function FullscreenNav({
     { id: 'weddings', label: t.nav.weddings, num: '04' },
     { id: 'events', label: t.nav.events, num: '05' },
     { id: 'portraits', label: t.nav.portraits, num: '06' },
-    { id: 'video-production', label: t.nav.videoProduction, num: '07' },
-    { id: 'video-editing', label: t.nav.videoEditing, num: '08' },
+    { id: 'studio', label: t.nav.studio, num: '07' },
+    { id: 'video', label: t.nav.videoCombined, num: '08' },
     { id: 'ngo', label: t.nav.ngo, num: '09' },
     { id: 'portfolio', label: t.nav.portfolio, num: '10' },
     { id: 'pricing', label: t.nav.pricing, num: '11' },
@@ -309,7 +309,7 @@ export function FullscreenNav({
                     rel="noopener noreferrer"
                     className="editorial-link inline-flex items-center gap-2 text-xs text-[#E5C185] hover:text-amber-100 pb-0.5 transition-colors"
                   >
-                    <span>Pic-Time Client Portal</span>
+                    <span>galerija.amoxphotography.com</span>
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
 

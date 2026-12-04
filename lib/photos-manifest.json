@@ -1,32 +1,6 @@
 {
-  "generatedAt": "2026-11-18T10:51:47.813Z",
+  "generatedAt": "2026-12-04T12:37:31.760Z",
   "categories": {
-    "svadbe": [
-      "AMX03165-Edit.jpg",
-      "AMX03254.jpg",
-      "AMX03291-Edit.jpg",
-      "AMX03293-Edit-1.jpg",
-      "AMX03300-Edit-1.jpg",
-      "AMX03333-Edit.jpg",
-      "AMX03363-Edit.jpg",
-      "AMX03367-Edit.jpg",
-      "AMX03376-Edit.jpg",
-      "AMX03398-Edit.jpg",
-      "AMX03410-Edit.jpg"
-    ],
-    "18-rodjendani": [
-      "AMX01858.jpg",
-      "AMX01869.jpg",
-      "AMX01879.jpg",
-      "AMX01896.jpg",
-      "AMX01909.jpg",
-      "AMX09846.jpg",
-      "AMX09847.jpg",
-      "AMX09850.jpg",
-      "AMX09862.jpg"
-    ],
-    "1-rodjendani": [],
-    "krstenja": [],
     "portreti": [
       "AMX00230-Edit.jpg",
       "AMX00255-Edit.jpg",
@@ -42,90 +16,51 @@
       "AMX04625.jpg",
       "AMX04631.jpg"
     ],
+    "18-rodjendani": [
+      "AMX01858.jpg",
+      "AMX01869.jpg",
+      "AMX01879.jpg",
+      "AMX01896.jpg",
+      "AMX01909.jpg",
+      "AMX09846.jpg",
+      "AMX09847.jpg",
+      "AMX09850.jpg",
+      "AMX09862.jpg"
+    ],
+    "krstenja": [
+      "AMX05811.jpg",
+      "AMX05816.jpg",
+      "AMX05881.jpg",
+      "AMX05998.jpg",
+      "AMX06007.jpg",
+      "AMX06016.jpg",
+      "AMX06211.jpg",
+      "AMX07781.jpg",
+      "AMX07789.jpg",
+      "AMX07805.jpg",
+      "AMX07829.jpg",
+      "AMX07877.jpg",
+      "AMX07903-2.jpg"
+    ],
+    "studijsko-slikanje": [],
+    "svadbe": [
+      "AMX03165-Edit.jpg",
+      "AMX03254.jpg",
+      "AMX03291-Edit.jpg",
+      "AMX03293-Edit-1.jpg",
+      "AMX03300-Edit-1.jpg",
+      "AMX03333-Edit.jpg",
+      "AMX03363-Edit.jpg",
+      "AMX03367-Edit.jpg",
+      "AMX03376-Edit.jpg",
+      "AMX03398-Edit.jpg",
+      "AMX03410-Edit.jpg"
+    ],
+    "1-rodjendani": [],
     "ngo-organizacije": [],
     "korporativni-dogadjaji": []
   },
   "dimensions": {
-    "svadbe/AMX03165-Edit.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "svadbe/AMX03254.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "svadbe/AMX03291-Edit.jpg": {
-      "height": 2749,
-      "width": 1833
-    },
-    "svadbe/AMX03293-Edit-1.jpg": {
-      "height": 3584,
-      "width": 2389
-    },
-    "svadbe/AMX03300-Edit-1.jpg": {
-      "height": 5224,
-      "width": 3483
-    },
-    "svadbe/AMX03333-Edit.jpg": {
-      "height": 5566,
-      "width": 3711
-    },
-    "svadbe/AMX03363-Edit.jpg": {
-      "height": 1555,
-      "width": 1037
-    },
-    "svadbe/AMX03367-Edit.jpg": {
-      "height": 5490,
-      "width": 3660
-    },
-    "svadbe/AMX03376-Edit.jpg": {
-      "height": 4673,
-      "width": 3115
-    },
-    "svadbe/AMX03398-Edit.jpg": {
-      "height": 6192,
-      "width": 4128
-    },
-    "svadbe/AMX03410-Edit.jpg": {
-      "height": 6192,
-      "width": 4128
-    },
-    "18-rodjendani/AMX01858.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "18-rodjendani/AMX01869.jpg": {
-      "height": 6192,
-      "width": 4128
-    },
-    "18-rodjendani/AMX01879.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "18-rodjendani/AMX01896.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "18-rodjendani/AMX01909.jpg": {
-      "height": 6192,
-      "width": 4128
-    },
-    "18-rodjendani/AMX09846.jpg": {
-      "height": 6192,
-      "width": 4128
-    },
-    "18-rodjendani/AMX09847.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "18-rodjendani/AMX09850.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
-    "18-rodjendani/AMX09862.jpg": {
-      "height": 4128,
-      "width": 6192
-    },
     "portreti/AMX00230-Edit.jpg": {
       "height": 6192,
       "width": 4128
@@ -176,6 +111,138 @@
     },
     "portreti/AMX04631.jpg": {
       "height": 5165,
+      "width": 4128
+    },
+    "18-rodjendani/AMX01858.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "18-rodjendani/AMX01869.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "18-rodjendani/AMX01879.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "18-rodjendani/AMX01896.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "18-rodjendani/AMX01909.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "18-rodjendani/AMX09846.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "18-rodjendani/AMX09847.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "18-rodjendani/AMX09850.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "18-rodjendani/AMX09862.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "krstenja/AMX05811.jpg": {
+      "height": 5512,
+      "width": 3675
+    },
+    "krstenja/AMX05816.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "krstenja/AMX05881.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "krstenja/AMX05998.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "krstenja/AMX06007.jpg": {
+      "height": 5320,
+      "width": 3547
+    },
+    "krstenja/AMX06016.jpg": {
+      "height": 3441,
+      "width": 5161
+    },
+    "krstenja/AMX06211.jpg": {
+      "height": 4590,
+      "width": 3060
+    },
+    "krstenja/AMX07781.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "krstenja/AMX07789.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "krstenja/AMX07805.jpg": {
+      "height": 4955,
+      "width": 3303
+    },
+    "krstenja/AMX07829.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "krstenja/AMX07877.jpg": {
+      "height": 3391,
+      "width": 5086
+    },
+    "krstenja/AMX07903-2.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "svadbe/AMX03165-Edit.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "svadbe/AMX03254.jpg": {
+      "height": 4128,
+      "width": 6192
+    },
+    "svadbe/AMX03291-Edit.jpg": {
+      "height": 2749,
+      "width": 1833
+    },
+    "svadbe/AMX03293-Edit-1.jpg": {
+      "height": 3584,
+      "width": 2389
+    },
+    "svadbe/AMX03300-Edit-1.jpg": {
+      "height": 5224,
+      "width": 3483
+    },
+    "svadbe/AMX03333-Edit.jpg": {
+      "height": 5566,
+      "width": 3711
+    },
+    "svadbe/AMX03363-Edit.jpg": {
+      "height": 1555,
+      "width": 1037
+    },
+    "svadbe/AMX03367-Edit.jpg": {
+      "height": 5490,
+      "width": 3660
+    },
+    "svadbe/AMX03376-Edit.jpg": {
+      "height": 4673,
+      "width": 3115
+    },
+    "svadbe/AMX03398-Edit.jpg": {
+      "height": 6192,
+      "width": 4128
+    },
+    "svadbe/AMX03410-Edit.jpg": {
+      "height": 6192,
       "width": 4128
     }
   }

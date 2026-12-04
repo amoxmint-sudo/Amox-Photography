@@ -52,6 +52,17 @@ export const CONTACT_SERVICE_OPTIONS: readonly ServiceOptionDefinition[] = [
     aliases: ['portraits', 'portreti', 'portreti / portraits'],
   },
   {
+    key: 'studio',
+    label: { sr: 'Studijsko slikanje', en: 'Studio Photography' },
+    aliases: [
+      'studio',
+      'studijsko-slikanje',
+      'studijsko slikanje',
+      'studijsko fotografisanje',
+      'studio photography',
+    ],
+  },
+  {
     key: 'video-production',
     label: { sr: 'Video produkcija i snimanje', en: 'Video Production & Filming' },
     aliases: [
@@ -60,6 +71,10 @@ export const CONTACT_SERVICE_OPTIONS: readonly ServiceOptionDefinition[] = [
       'video production & filming',
       'video produkcija i montaža',
       'video production & editing',
+      'video produkcija i postprodukcija (montaža)',
+      'video production & post-production (editing)',
+      'video produkcija i postprodukcija',
+      'video production & post-production',
       'video produkcija',
       'video production',
     ],

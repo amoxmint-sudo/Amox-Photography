@@ -12,6 +12,7 @@ export interface PagePhotoSelection {
     weddings: SectionPhotoAllocation;
     events: SectionPhotoAllocation;
     portraits: SectionPhotoAllocation;
+    studio: SectionPhotoAllocation;
     ngo: SectionPhotoAllocation;
     corporate: SectionPhotoAllocation;
   };
@@ -155,12 +156,14 @@ export function allocatePagePhotos(
   const svadbePool = getUniqueCategoryItems(items, 'svadbe');
   const rodjendani18Pool = getUniqueCategoryItems(items, '18-rodjendani');
   const portretiPool = getUniqueCategoryItems(items, 'portreti');
+  const studioPool = getUniqueCategoryItems(items, 'studijsko-slikanje');
   const ngoPool = getUniqueCategoryItems(items, 'ngo-organizacije');
   const corporatePool = getUniqueCategoryItems(items, 'korporativni-dogadjaji');
 
   const weddingsAlloc = allocateSingleVerticalForCategory(svadbePool, rng, usedPaths);
   const eventsAlloc = allocateSingleVerticalForCategory(rodjendani18Pool, rng, usedPaths);
   const portraitsAlloc = allocateSingleVerticalForCategory(portretiPool, rng, usedPaths);
+  const studioAlloc = allocateSingleVerticalForCategory(studioPool, rng, usedPaths);
   const ngoAlloc = allocateSingleVerticalForCategory(ngoPool, rng, usedPaths);
   const corporateAlloc = allocateSingleVerticalForCategory(corporatePool, rng, usedPaths);
 
@@ -173,6 +176,9 @@ export function allocatePagePhotos(
   }
   if (portraitsAlloc.brandIntroItem) {
     brandIntroCoverBySlug.portraits = portraitsAlloc.brandIntroItem;
+  }
+  if (studioAlloc.brandIntroItem) {
+    brandIntroCoverBySlug.studio = studioAlloc.brandIntroItem;
   }
   if (ngoAlloc.brandIntroItem) {
     brandIntroCoverBySlug.ngo = ngoAlloc.brandIntroItem;
@@ -187,6 +193,7 @@ export function allocatePagePhotos(
       weddings: weddingsAlloc.sectionAllocation,
       events: eventsAlloc.sectionAllocation,
       portraits: portraitsAlloc.sectionAllocation,
+      studio: studioAlloc.sectionAllocation,
       ngo: ngoAlloc.sectionAllocation,
       corporate: corporateAlloc.sectionAllocation,
     },
@@ -199,11 +206,12 @@ export interface PortfolioGalleryOrder {
 }
 
 const ALL_PORTFOLIO_CATEGORY_IDS: readonly PortfolioCategoryId[] = [
-  'svadbe',
-  '18-rodjendani',
-  '1-rodjendani',
-  'krstenja',
   'portreti',
+  '18-rodjendani',
+  'krstenja',
+  'studijsko-slikanje',
+  'svadbe',
+  '1-rodjendani',
   'ngo-organizacije',
   'korporativni-dogadjaji',
 ];
@@ -228,6 +236,7 @@ export function buildPortfolioGalleryOrder(
     '1-rodjendani': [],
     krstenja: [],
     portreti: [],
+    'studijsko-slikanje': [],
     'ngo-organizacije': [],
     'korporativni-dogadjaji': [],
   };

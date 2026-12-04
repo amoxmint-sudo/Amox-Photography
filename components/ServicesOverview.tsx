@@ -13,6 +13,7 @@ import {
   Sparkles,
   Building2,
   Users,
+  Aperture,
 } from 'lucide-react';
 import { EditorialReveal } from './EditorialReveal';
 
@@ -55,6 +56,12 @@ export function ServicesOverview({
     (lang === 'sr'
       ? 'Dokumentovanje organizacija — Primer kadra'
       : 'Institutional Documentation — Frame example');
+
+  const studioPrimary = selectedPhotos?.studio?.primary;
+  const studioMainSrc = studioPrimary?.imagePath || SITE_CONFIG.images.studio;
+  const studioMainTitle =
+    studioPrimary?.title[lang] ||
+    (lang === 'sr' ? 'Studijsko slikanje — Primer kadra' : 'Studio Photography — Frame example');
 
   return (
     <div className="space-y-0">
@@ -331,7 +338,125 @@ export function ServicesOverview({
         </div>
       </section>
 
-      {/* 4. Video produkcija i montaža / Video Production & Editing */}
+      {/* 4. Studijsko slikanje / Studio Photography */}
+      <section
+        id="studio"
+        className="py-20 lg:py-28 bg-[#FFFFFF] border-t border-[#EAE3D9]"
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-6 space-y-6">
+              <EditorialReveal variant="heading">
+                <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-[#8C5835] mb-4">
+                  <Aperture className="w-4 h-4" />
+                  <span>04 · {lang === 'sr' ? 'Kontrolisano Svetlo i Studio' : 'Controlled Light & Studio'}</span>
+                </div>
+
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-editorial text-[#211B17] tracking-tight">
+                  {lang === 'sr' ? 'Studijsko slikanje' : 'Studio Photography'}
+                </h2>
+              </EditorialReveal>
+
+              <EditorialReveal variant="text" delay={0.08}>
+                <p className="text-sm sm:text-base text-[#6E645A] leading-relaxed">
+                  {t.servicesOverview.studioIntro}
+                </p>
+              </EditorialReveal>
+
+              <EditorialReveal variant="text" delay={0.14} className="space-y-2.5 pt-1">
+                <span className="text-[11px] font-mono tracking-wider uppercase text-stone-400 block">
+                  {lang === 'sr' ? 'Najčešći studijski formati:' : 'Studio Session Formats:'}
+                </span>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-[#524941]">
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#8C5835] shrink-0" />
+                    <span>{lang === 'sr' ? 'Poslovni i lični portreti' : 'Business & personal portraits'}</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#8C5835] shrink-0" />
+                    <span>{lang === 'sr' ? 'Modni i editorial setovi' : 'Fashion & editorial shoots'}</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#8C5835] shrink-0" />
+                    <span>{lang === 'sr' ? 'Porodične i par sesije' : 'Family & couple sessions'}</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-3.5 h-3.5 text-[#8C5835] shrink-0" />
+                    <span>{lang === 'sr' ? 'Kontrolisana studijska rasveta' : 'Controlled studio lighting'}</span>
+                  </li>
+                </ul>
+              </EditorialReveal>
+
+              <EditorialReveal variant="fade-up" delay={0.22} className="pt-2">
+                <button
+                  type="button"
+                  onClick={() =>
+                    onSelectServiceForInquiry(
+                      lang === 'sr' ? 'Studijsko slikanje' : 'Studio Photography'
+                    )
+                  }
+                  className="group inline-flex items-center gap-2.5 px-6 py-3.5 text-xs uppercase tracking-[0.2em] font-medium text-white bg-[#211B17] hover:bg-[#8C5835] hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.98] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8C5835]"
+                >
+                  <span>
+                    {lang === 'sr' ? 'Zakaži studijsko slikanje' : 'Book Studio Session'}
+                  </span>
+                  <ArrowRight className="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1.5" />
+                </button>
+              </EditorialReveal>
+            </div>
+
+            <EditorialReveal
+              variant="image-reveal"
+              delay={0.12}
+              parallaxOffset={-8}
+              className="lg:col-span-6"
+            >
+              <div
+                data-service-photo="studio-primary"
+                data-selected-photo={studioMainSrc}
+                onClick={() =>
+                  onOpenPhoto(
+                    studioMainSrc,
+                    studioMainTitle,
+                    'studijsko-slikanje'
+                  )
+                }
+                role="button"
+                tabIndex={0}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onOpenPhoto(
+                      studioMainSrc,
+                      studioMainTitle,
+                      'studijsko-slikanje'
+                    );
+                  }
+                }}
+                className="group relative aspect-[2/3] lg:aspect-[4/5] w-full max-w-md mx-auto overflow-hidden bg-[#E0D7CB] cursor-pointer shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#8C5835]"
+              >
+                <Image
+                  src={studioMainSrc}
+                  alt={
+                    studioPrimary?.alt[lang] ||
+                    (lang === 'sr' ? 'Studijsko slikanje — primer kadra' : 'Studio photography — example frame')
+                  }
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 480px"
+                  className="object-cover object-top group-hover:scale-[1.055] transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/5 transition-colors duration-300" />
+                <div className="absolute bottom-3 left-3 bg-[#1B1613]/85 backdrop-blur-sm px-3 py-1.5 text-[10px] text-stone-200 font-mono tracking-widest uppercase transition-transform duration-300 group-hover:translate-x-1">
+                  {lang === 'sr' ? 'Klikni za uvećanje' : 'Click to enlarge'}
+                </div>
+              </div>
+            </EditorialReveal>
+          </div>
+        </div>
+      </section>
+
+      {/* 5. Video produkcija i montaža / Video Production & Editing */}
       <section
         id="video"
         className="py-20 lg:py-28 bg-[#1B1613] text-[#F5F0E8] border-t border-[#2C241E]"
@@ -342,7 +467,7 @@ export function ServicesOverview({
               <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-[#D4A373] font-medium mb-4">
                 <Video className="w-4 h-4" />
                 <span>
-                  04 · {lang === 'sr' ? 'Pokretne Slike i Postprodukcija' : 'Moving Images & Post-Production'}
+                  05 · {lang === 'sr' ? 'Pokretne Slike i Postprodukcija' : 'Moving Images & Post-Production'}
                 </span>
               </div>
 
@@ -480,7 +605,7 @@ export function ServicesOverview({
         </div>
       </section>
 
-      {/* 5. Nevladine organizacije i institucije / NGO & Organizations */}
+      {/* 6. Nevladine organizacije i institucije / NGO & Organizations */}
       <section
         id="ngo"
         className="py-20 lg:py-28 bg-[#FAF8F5] border-t border-[#EAE3D9]"
@@ -491,7 +616,7 @@ export function ServicesOverview({
               <EditorialReveal variant="heading">
                 <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-[0.22em] text-[#8C5835] mb-4">
                   <Building2 className="w-4 h-4" />
-                  <span>05 · {lang === 'sr' ? 'Organizacije i Institucije' : 'Organizations & Institutions'}</span>
+                  <span>06 · {lang === 'sr' ? 'Organizacije i Institucije' : 'Organizations & Institutions'}</span>
                 </div>
 
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-serif-editorial text-[#211B17] tracking-tight">

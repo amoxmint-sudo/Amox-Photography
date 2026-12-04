@@ -2,11 +2,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const CATEGORY_FOLDERS = [
-  'svadbe',
-  '18-rodjendani',
-  '1-rodjendani',
-  'krstenja',
   'portreti',
+  '18-rodjendani',
+  'krstenja',
+  'studijsko-slikanje',
+  'svadbe',
+  '1-rodjendani',
   'ngo-organizacije',
   'korporativni-dogadjaji',
 ];

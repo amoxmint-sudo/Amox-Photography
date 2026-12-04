@@ -438,6 +438,15 @@ export function buildPageJsonLd(
     };
   }
 
+  const primaryImageObject = {
+    '@type': 'ImageObject',
+    url: resolvedAboutImageUrl,
+    contentUrl: resolvedAboutImageUrl,
+    width: 1200,
+    height: 1500,
+    caption: cfg.ogImageAlt,
+  };
+
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -446,7 +455,18 @@ export function buildPageJsonLd(
         name: 'Amox Photography',
         alternateName: ['Amox Photography & Film', 'AMOX Photography'],
         inLanguage: lang,
+        image: primaryImageObject,
         ...(verifiedOrigin ? { url: verifiedOrigin } : {}),
+      },
+      {
+        '@type': 'WebPage',
+        name: cfg.title,
+        description: cfg.description,
+        inLanguage: lang,
+        ...(cfg.canonicalUrl ? { url: cfg.canonicalUrl } : {}),
+        primaryImageOfPage: primaryImageObject,
+        thumbnailUrl: resolvedAboutImageUrl,
+        image: primaryImageObject,
       },
       {
         '@type': 'ProfessionalService',
@@ -460,6 +480,7 @@ export function buildPageJsonLd(
         telephone: SITE_CONFIG.phone,
         ...(verifiedOrigin ? { url: verifiedOrigin } : {}),
         image: resolvedAboutImageUrl,
+        logo: primaryImageObject,
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Surdulica',

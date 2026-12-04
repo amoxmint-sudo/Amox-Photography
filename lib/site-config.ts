@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   instagramUrl: 'https://www.instagram.com/amox.photography/',
   tiktokUrl: 'https://www.tiktok.com/@amox.ph',
   youtubeUrl: 'https://www.youtube.com/@amoxphotography',
-  picTimeClientUrl: 'https://amoxmint.pic-time.com/client',
+  picTimeClientUrl: 'https://galerija.amoxphotography.com',
   serviceArea: {
     sr: 'Dostupan širom Srbije i u susednim zemljama. Ostale destinacije po dogovoru.',
     en: 'Available throughout Serbia and neighboring countries. Other destinations by arrangement.',
@@ -27,6 +27,7 @@ export const SITE_CONFIG = {
     wedding: '/photos/svadbe/AMX03291-Edit.jpg',
     event: '/photos/18-rodjendani/AMX09846.jpg',
     portrait: '/images/Fotografije.jpg',
+    studio: '/images/Fotografije.jpg',
     videoProduction: '/images/Sniamnje.jpg',
     videoEditing: '/images/Editing.jpg',
     ngo: '/images/NGO.jpg',

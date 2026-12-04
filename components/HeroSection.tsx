@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import { motion, useReducedMotion } from 'motion/react';
 import { SITE_CONFIG, Language } from '@/lib/site-config';
 import { translations } from '@/lib/translations';
@@ -30,28 +29,18 @@ export function HeroSection({
       aria-label={lang === 'sr' ? 'Uvodna sekcija' : 'Hero section'}
       className="relative min-h-[92vh] flex flex-col justify-between overflow-hidden bg-[#1B1613] text-[#FAF8F5]"
     >
-      {/* 1 & 2. Main background photograph with gradual fade-in and slow cinematic camera zoom */}
+      {/* 1 & 2. Main decorative background photograph with gradual fade-in and slow cinematic camera zoom */}
       <motion.div
         data-nosnippet
+        aria-hidden="true"
         initial={prefersReducedMotion ? false : { opacity: 0, scale: 1.04 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 1.35, ease: [0.16, 1, 0.3, 1] }}
         className="absolute inset-0 z-0 overflow-hidden"
       >
-        <div className="relative w-full h-full animate-hero-zoom">
-          <Image
-            src={SITE_CONFIG.images.hero}
-            alt={
-              lang === 'sr'
-                ? 'Uvodni pozadinski kadar u sali'
-                : 'Opening background frame in theater hall'
-            }
-            fill
-            sizes="100vw"
-            className="object-cover object-[58%_42%] sm:object-[55%_45%] lg:object-center brightness-[0.72] contrast-[1.05]"
-            referrerPolicy="no-referrer"
-          />
-        </div>
+        <div
+          className="relative w-full h-full animate-hero-zoom bg-[url('/photos/portreti/AMX04056.jpg')] bg-cover bg-[58%_42%] sm:bg-[55%_45%] lg:bg-center brightness-[0.72] contrast-[1.05]"
+        />
         {/* Measured editorial scrim */}
         <div className="absolute inset-0 bg-gradient-to-t from-[#1B1613] via-black/40 to-black/25" />
       </motion.div>

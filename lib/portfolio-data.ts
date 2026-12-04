@@ -40,6 +40,7 @@ export type ServiceInquiryKey =
   | 'weddings'
   | 'events'
   | 'portraits'
+  | 'studio'
   | 'video-production'
   | 'video-editing'
   | 'ngo'
@@ -360,57 +361,60 @@ export const PACKAGES_DATA: PackageItem[] = [
     },
   },
   {
-    id: 'pkg-video-production',
-    serviceKey: 'video-production',
-    title: { sr: 'Video produkcija i snimanje', en: 'Video Production & Filming' },
+    id: 'pkg-studio',
+    serviceKey: 'studio',
+    title: { sr: 'Studijsko slikanje', en: 'Studio Photography' },
     description: {
-      sr: 'Usluga snimanja i kreiranja video materijala za događaje, proslave, venčanja, poslovne događaje, konferencije, organizacije i druge projekte.',
-      en: 'Video filming and production service for events, celebrations, weddings, corporate events, conferences, organizations, and custom projects.',
+      sr: 'Profesionalno studijsko fotografisanje sa kontrolisanom rasvetom za lične, poslovne, modne i porodične sesije.',
+      en: 'Professional studio photography with controlled lighting for personal, business, fashion, and family sessions.',
     },
     features: {
       sr: [
-        'Snimanje događaja, proslava, venčanja i konferencija',
-        'Kreiranje autentičnog video materijala na lokaciji',
-        'Pažljivo kadriranje i rad sa prirodnim i ambijentalnim svetlom',
-        'Prilagođen pristup vrsti događaja i potrebama projekta',
+        'Rad sa kontrolisanom studijskom rasvetom i pozadinama',
+        'Konsultacije oko stajlinga, koncepta i poziranja',
+        'Pažljiva selekcija i prirodna obrada fotografija',
+        'Isporuka u visokoj rezoluciji za štampu i digitalne mreže',
       ],
       en: [
-        'Filming events, celebrations, weddings, and conferences',
-        'Creating authentic on-location video material',
-        'Intentional framing with natural and ambient lighting',
-        'Approach tailored to the event format and project needs',
+        'Controlled studio lighting setups and clean backdrops',
+        'Guidance on styling, concept, and natural posing',
+        'Careful selection and refined skin & tone retouching',
+        'High-resolution delivery optimized for print and digital',
       ],
     },
     note: {
-      sr: 'Obim snimanja i detalji definišu se prema vrsti projekta.',
-      en: 'Filming scope and details are defined according to your project.',
+      sr: 'Trajanje sesije, broj pozadina i isporuka definišu se po dogovoru.',
+      en: 'Session length, backdrop setups, and deliverables are arranged together.',
     },
   },
   {
-    id: 'pkg-video-editing',
-    serviceKey: 'video-editing',
-    title: { sr: 'Video montaža i postprodukcija', en: 'Video Editing & Post-Production' },
+    id: 'pkg-video',
+    serviceKey: 'video-production',
+    title: {
+      sr: 'Video produkcija i postprodukcija (montaža)',
+      en: 'Video Production & Post-Production (Editing)',
+    },
     description: {
-      sr: 'Samostalna usluga montaže materijala koji ste već snimili — povezivanje kadrova, obrada boja, zvuk i prilagođavanje željenim formatima.',
-      en: 'Standalone editing service for footage you have already recorded — frame assembly, color grading, audio alignment, and multi-platform formatting.',
+      sr: 'Kompletna video produkcija i snimanje na lokaciji, kao i samostalna montaža i postprodukcija već snimljenog materijala.',
+      en: 'Full on-location video production and filming, as well as standalone editing and post-production of existing footage.',
     },
     features: {
       sr: [
-        'Selekcija i smisleno povezivanje snimljenih kadrova',
-        'Obrada boja (kolor korekcija) i usklađivanje zvuka',
-        'Muzička podloga i titlovi prema dogovoru',
-        'Prilagođavanje videa društvenim mrežama i drugim namenama',
+        'Snimanje događaja, proslava, venčanja, konferencija i organizacija',
+        'Montaža dugih i kratkih formata, ritmično povezivanje kadrova',
+        'Obrada boja (kolor korekcija), dizajn zvuka, muzika i titlovi',
+        'Prilagođavanje za YouTube, društvene mreže i druge formate',
       ],
       en: [
-        'Selection and rhythmic assembly of recorded footage',
-        'Color grading and audio synchronization',
-        'Music selection and subtitles by arrangement',
-        'Adapting videos for social media and other platforms',
+        'Filming events, celebrations, weddings, conferences, and organizations',
+        'Long- and short-form video editing with intentional pacing',
+        'Color grading, audio synchronization, music, and subtitles',
+        'Delivery formatted for YouTube, social media, and web',
       ],
     },
     note: {
-      sr: 'Ponuda se formira prema obimu materijala i željenom formatu.',
-      en: 'Proposal tailored to your source footage and target format.',
+      sr: 'Moguće je angažovanje samo za snimanje, samo za montažu ili kompletan paket.',
+      en: 'Available as filming-only, editing-only, or a complete production package.',
     },
   },
   {
@@ -483,8 +487,8 @@ export const FAQ_DATA: FAQItem[] = [
       en: 'How and in what format are photos and films delivered?',
     },
     answer: {
-      sr: 'Fotografije se klijentima isporučuju u visokoj rezoluciji putem profesionalne, bezbedne Pic-Time klijentske galerije (https://amoxmint.pic-time.com/client), gde ih možete pregledati, sačuvati i podeliti sa najbližima. Video materijali se isporučuju putem pouzdanih digitalnih linkova u punoj HD ili 4K rezoluciji.',
-      en: 'Photographs are delivered in high resolution via our private, secure Pic-Time client platform (https://amoxmint.pic-time.com/client), allowing effortless viewing, downloading, and sharing with loved ones. Films are delivered via cloud links in full HD or 4K.',
+      sr: 'Fotografije se klijentima isporučuju u visokoj rezoluciji putem profesionalne, bezbedne klijentske galerije (https://galerija.amoxphotography.com), gde ih možete pregledati, sačuvati i podeliti sa najbližima. Video materijali se isporučuju putem pouzdanih digitalnih linkova u punoj HD ili 4K rezoluciji.',
+      en: 'Photographs are delivered in high resolution via our private, secure client gallery platform (https://galerija.amoxphotography.com), allowing effortless viewing, downloading, and sharing with loved ones. Films are delivered via cloud links in full HD or 4K.',
     },
   },
   {

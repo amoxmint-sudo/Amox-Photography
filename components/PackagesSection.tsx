@@ -35,7 +35,7 @@ export function PackagesSection({ lang, onSelectPackage }: PackagesSectionProps)
           </EditorialReveal>
         </div>
 
-        {/* 5 Category Cards Grid with staggered repeatable reveal & hover lift */}
+        {/* 6 Category Cards Grid with staggered repeatable reveal & hover lift */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
           {PACKAGES_DATA.map((pkg, index) => {
             return (

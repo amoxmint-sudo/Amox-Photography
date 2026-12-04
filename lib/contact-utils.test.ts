@@ -125,7 +125,7 @@ test('buildWeb3FormsPayload includes access_key and all 7 form fields', () => {
   assert.equal(payload.message, 'Želimo fotografisanje i snimanje.');
 });
 
-test('PORTFOLIO_CATEGORIES has 6 separate cards (3x2 grid) with separate video filming and video editing cards, while PACKAGES_DATA and inquiry options also preserve both services', () => {
+test('PORTFOLIO_CATEGORIES has 6 cards, PACKAGES_DATA includes Studijsko slikanje and combines Video Production & Post-Production, while contact inquiry options keep both video services and Studijsko slikanje separate', () => {
   assert.equal(PORTFOLIO_CATEGORIES.length, 6);
   assert.deepEqual(
     PORTFOLIO_CATEGORIES.map((c) => c.title.sr),
@@ -140,11 +140,16 @@ test('PORTFOLIO_CATEGORIES has 6 separate cards (3x2 grid) with separate video f
   );
 
   const pkgIds = PACKAGES_DATA.map((p) => p.id);
-  assert.ok(pkgIds.includes('pkg-video-production'));
-  assert.ok(pkgIds.includes('pkg-video-editing'));
-  assert.ok(!pkgIds.includes('pkg-video'));
+  assert.ok(pkgIds.includes('pkg-studio'));
+  assert.ok(pkgIds.includes('pkg-video'));
+  assert.ok(!pkgIds.includes('pkg-video-production'));
+  assert.ok(!pkgIds.includes('pkg-video-editing'));
 
-  // Check SR and EN inquiry generation for both video services
+  // Check SR and EN inquiry generation for separate studio and both video services
+  assert.equal(
+    getLocalizedServiceLabel('Studijsko slikanje', 'en'),
+    'Studio Photography'
+  );
   assert.equal(
     getLocalizedServiceLabel('Video produkcija i snimanje', 'en'),
     'Video Production & Filming'

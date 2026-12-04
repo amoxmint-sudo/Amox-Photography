@@ -21,6 +21,35 @@ const nextConfig: NextConfig = {
   },
   output: 'standalone',
   transpilePackages: ['motion'],
+  async headers() {
+    return [
+      {
+        source: '/photos/portreti/AMX04056.jpg',
+        headers: [
+          {
+            key: 'X-Robots-Tag',
+            value: 'noimageindex',
+          },
+        ],
+      },
+      {
+        source: '/_next/image',
+        has: [
+          {
+            type: 'query',
+            key: 'url',
+            value: '.*AMX04056.*',
+          },
+        ],
+        headers: [
+          {
+            key: 'X-Robots-Tag',
+            value: 'noimageindex',
+          },
+        ],
+      },
+    ];
+  },
   webpack: (config, {dev}) => {
     // HMR is disabled in AI Studio via DISABLE_HMR env var.
     // Do not modify—file watching is disabled to prevent flickering during agent edits.

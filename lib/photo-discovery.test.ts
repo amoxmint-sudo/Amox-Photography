@@ -10,15 +10,16 @@ import {
 } from './photo-categories';
 import { discoverPortfolioPhotos } from './photo-discovery';
 
-test('PHOTO_GALLERY_CATEGORIES defines the exact 7 portfolio categories and folder names', () => {
-  assert.equal(PHOTO_GALLERY_CATEGORIES.length, 7);
+test('PHOTO_GALLERY_CATEGORIES defines the exact 8 portfolio categories and folder names', () => {
+  assert.equal(PHOTO_GALLERY_CATEGORIES.length, 8);
 
   const expected = [
-    { id: 'svadbe', sr: 'Svadbe', en: 'Weddings' },
-    { id: '18-rodjendani', sr: '18. rođendani', en: '18th Birthdays' },
-    { id: '1-rodjendani', sr: '1. rođendani', en: '1st Birthdays' },
-    { id: 'krstenja', sr: 'Krštenja', en: 'Baptisms' },
     { id: 'portreti', sr: 'Portreti', en: 'Portraits' },
+    { id: '18-rodjendani', sr: '18. rođendani', en: '18th Birthdays' },
+    { id: 'krstenja', sr: 'Krštenja', en: 'Baptisms' },
+    { id: 'studijsko-slikanje', sr: 'Studijsko slikanje', en: 'Studio Photography' },
+    { id: 'svadbe', sr: 'Svadbe', en: 'Weddings' },
+    { id: '1-rodjendani', sr: '1. rođendani', en: '1st Birthdays' },
     { id: 'ngo-organizacije', sr: 'NGO i organizacije', en: 'NGOs & Organizations' },
     { id: 'korporativni-dogadjaji', sr: 'Korporativni događaji', en: 'Corporate Events' },
   ];
@@ -99,11 +100,12 @@ test('discoverPortfolioPhotos reads real width, height, and aspectRatio from act
   assert.equal(result.countsByCategory['svadbe'], 11);
   assert.equal(result.countsByCategory['18-rodjendani'], 9);
   assert.equal(result.countsByCategory['1-rodjendani'], 0);
-  assert.equal(result.countsByCategory['krstenja'], 0);
+  assert.equal(result.countsByCategory['krstenja'], 13);
   assert.equal(result.countsByCategory['portreti'], 13);
+  assert.equal(result.countsByCategory['studijsko-slikanje'], 0);
   assert.equal(result.countsByCategory['ngo-organizacije'], 0);
   assert.equal(result.countsByCategory['korporativni-dogadjaji'], 0);
-  assert.equal(result.items.length, 33);
+  assert.equal(result.items.length, 46);
 
   const svadbaLandscape = result.items.find((i) =>
     i.imagePath.endsWith('/AMX03165-Edit.jpg')

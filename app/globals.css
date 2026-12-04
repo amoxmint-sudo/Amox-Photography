@@ -170,6 +170,20 @@
   scrollbar-width: none;
 }
 
+/* Align Google review widget left in footer to line up cleanly with Senja and contact details */
+footer .review-widget_net .grw-net-widget {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+footer .review-widget_net .grw-net-widget-one {
+  justify-content: flex-start !important;
+}
+
+footer .review-widget_net .branding {
+  text-align: left !important;
+}
+
 /* Reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
   *,

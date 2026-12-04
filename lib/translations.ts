@@ -6,6 +6,7 @@ export interface TranslationSchema {
     weddings: string;
     events: string;
     portraits: string;
+    studio: string;
     videoCombined: string;
     videoProduction: string;
     videoEditing: string;
@@ -41,6 +42,7 @@ export interface TranslationSchema {
     weddingsIntro: string;
     eventsIntro: string;
     portraitsIntro: string;
+    studioIntro: string;
     videoProductionIntro: string;
     videoEditingIntro: string;
     ngoIntro: string;
@@ -86,6 +88,7 @@ export interface TranslationSchema {
     rodjendani1: string;
     krstenja: string;
     portreti: string;
+    studijskoSlikanje: string;
     ngoOrganizacije: string;
     korporativniDogadjaji: string;
     noItems: string;
@@ -170,6 +173,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       weddings: 'Venčanja',
       events: 'Rođendani i događaji',
       portraits: 'Portreti',
+      studio: 'Studijsko slikanje',
       videoCombined: 'Video produkcija i postprodukcija',
       videoProduction: 'Video produkcija i snimanje',
       videoEditing: 'Video montaža i postprodukcija',
@@ -205,6 +209,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       weddingsIntro: 'Dan venčanja proleti brže nego što očekujete. Dok vi nazdravljate sa gostima i uživate u svom danu, mi beležimo sve ono što biste inače propustili — suzu u uglu oka vaših roditelja, smeh tokom jutarnjih priprema i filmsku atmosferu prvog plesa. Rezultat su fotografije i filmovi kojima se ne divite samo zbog estetike, već zato što vas i posle deset godina vraćaju tačno u taj osećaj.',
       eventsIntro: 'Punoletstva i porodični jubileji nose posebnu vrstu euforije. Umesto ukočenog ređanja za grupne fotografije, fokusiramo se na pokret, scenografiju, muziku i susrete generacija — stvarajući vizuelnu reportažu koja prenosi punu temperaturu vaše proslave.',
       portraitsIntro: 'Dobar portret ne pokazuje samo kako neko izgleda, već ko je ta osoba kada spusti gard. Radimo na lokacijama koje vama prijaju — pod otvorenim nebom ili uz pažljivo postavljenu rasvetu — kreirajući vizuelni identitet za kreativce, preduzetnike ili vašu ličnu kolekciju.',
+      studioIntro: 'Studijsko fotografisanje pruža potpunu kontrolu nad svetlom, senkama i pozadinom, omogućavajući čist i bezvremenski vizuelni izraz. Idealno je za poslovne portrete, modne i kreativne editorijale, kao i za porodične uspomene u mirnom i precizno pripremljenom ambijentu.',
       videoProductionIntro: 'Pokretna slika traži razmišljanje u scenama, zvuku i dinamici. Koristeći savremene kamere, stabilizaciju, dronove i profesionalno snimanje zvuka, pretvaramo događaje, proslave i autorske projekte u filmove koji imaju dubinu i bioskopski karakter.',
       videoEditingIntro: 'U montaži se priča zapravo rađa. Za produkcije, YouTube kreatore, podkaste i brendove preuzimamo kompletan proces postprodukcije: selekciju najboljih dublova, građenje ritma koji zadržava gledaoce, preciznu korekciju boja i pripremu za sve digitalne platforme.',
       ngoIntro: 'Projekti koji menjaju zajednicu zaslužuju više od protokolarnih fotografija. Sa direktnim iskustvom u nevladinom sektoru i dokumentarnom filmu, razumemo rad na terenu i standarde komunikacije prema donatorima i javnosti — pretvarajući vaše inicijative u snažne vizuelne dokaze o ostvarenom uticaju.',
@@ -250,6 +255,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       rodjendani1: '1. rođendani',
       krstenja: 'Krštenja',
       portreti: 'Portreti',
+      studijskoSlikanje: 'Studijsko slikanje',
       ngoOrganizacije: 'NGO i organizacije',
       korporativniDogadjaji: 'Korporativni događaji',
       noItems: 'Trenutno nema fotografija u izabranoj kategoriji.',
@@ -321,7 +327,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       serviceArea: 'Dostupan širom Srbije i u susednim zemljama. Ostale destinacije po dogovoru.',
       rights: 'Sva prava zadržana.',
       locationBadge: 'SURDULICA · SRBIJA · REGION',
-      clientGallery: 'Klijentska Pic-Time galerija',
+      clientGallery: 'Klijentska galerija',
       navigation: 'Navigacija',
       social: 'Društvene mreže',
       contact: 'Kontakt',
@@ -335,6 +341,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       weddings: 'Weddings',
       events: 'Birthdays & Events',
       portraits: 'Portraits',
+      studio: 'Studio Photography',
       videoCombined: 'Video Production & Post-Production',
       videoProduction: 'Video Production & Filming',
       videoEditing: 'Video Editing & Post-Production',
@@ -370,6 +377,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       weddingsIntro: 'Your wedding day flies by faster than you ever expect. While you raise a glass with your guests and savor every moment of your celebration, we capture everything you might otherwise miss — the quiet tear in the corner of your parents’ eyes, the laughter during morning preparations, and the cinematic atmosphere of your first dance. The result is photography and film you cherish not only for their aesthetic beauty, but because ten years later they bring you right back to that exact feeling.',
       eventsIntro: 'Coming-of-age celebrations and family milestones carry a distinct kind of euphoria. Instead of stiff, lined-up group photos, we focus on movement, stage design, music, and the meeting of generations — creating a visual reportage that captures the full pulse and energy of your celebration.',
       portraitsIntro: 'A compelling portrait shows not just how someone looks, but who they are when they let their guard down. We work in locations where you feel most comfortable — under open skies or with carefully sculpted lighting — crafting a visual identity for creatives, entrepreneurs, or your personal collection.',
+      studioIntro: 'Studio photography offers full control over light, shadows, and backdrops, delivering a refined and timeless visual aesthetic. It is ideal for executive portraits, fashion and creative editorials, as well as intimate family sessions in a calm, carefully crafted studio environment.',
       videoProductionIntro: 'Moving images demand thinking in scenes, sound, and dynamics. Using modern cameras, stabilization systems, drones, and professional audio recording, we transform events, celebrations, and signature projects into films with depth and theatrical character.',
       videoEditingIntro: 'The edit is where a story truly comes to life. For productions, YouTube creators, podcasts, and brands, we take over the entire post-production process: selecting the strongest takes, building a rhythm that holds viewers’ attention, precise color grading, and preparing deliverables for every digital platform.',
       ngoIntro: 'Projects that transform communities deserve far more than protocol photography. With firsthand experience in the non-profit sector and documentary filmmaking, we understand fieldwork and the communication standards expected by donors and the public — turning your initiatives into powerful visual proof of real-world impact.',
@@ -415,6 +423,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       rodjendani1: '1st Birthdays',
       krstenja: 'Baptisms',
       portreti: 'Portraits',
+      studijskoSlikanje: 'Studio Photography',
       ngoOrganizacije: 'NGOs & Organizations',
       korporativniDogadjaji: 'Corporate Events',
       noItems: 'No photographs currently in this category.',
@@ -486,7 +495,7 @@ export const translations: Record<'sr' | 'en', TranslationSchema> = {
       serviceArea: 'Available throughout Serbia and neighboring countries. Other destinations by arrangement.',
       rights: 'All rights reserved.',
       locationBadge: 'SURDULICA · SERBIA · REGION',
-      clientGallery: 'Client Pic-Time Gallery',
+      clientGallery: 'Client Gallery',
       navigation: 'Navigation',
       social: 'Social Channels',
       contact: 'Direct Contact',

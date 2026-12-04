@@ -16,6 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     };
 
+    const primaryImage = `${BASE_URL}/images/amox-photography.jpg`;
+
     return [
       {
         url: srUrl,
@@ -23,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: 'monthly' as const,
         priority: route === '' ? 1.0 : 0.85,
         alternates,
+        images: [primaryImage],
       },
       {
         url: enUrl,
@@ -30,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         changeFrequency: 'monthly' as const,
         priority: route === '' ? 0.9 : 0.8,
         alternates,
+        images: [primaryImage],
       },
     ];
   });

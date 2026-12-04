@@ -279,10 +279,19 @@ test('buildPageJsonLd generates valid Schema.org structured data for home and mo
   const graph = homeJsonSr['@graph'] as Record<string, unknown>[];
   assert.equal(graph[0]['@type'], 'WebSite');
   assert.equal(graph[0].name, 'Amox Photography');
-  assert.equal(graph[1]['@type'], 'ProfessionalService');
-  assert.equal(graph[1].name, 'Amox Photography');
+  assert.equal(graph[1]['@type'], 'WebPage');
   assert.equal(
-    graph[1].image,
+    graph[1].thumbnailUrl,
+    'https://amoxphotography.com/images/amox-photography.jpg'
+  );
+  assert.equal(
+    (graph[1].primaryImageOfPage as { url?: string })?.url,
+    'https://amoxphotography.com/images/amox-photography.jpg'
+  );
+  assert.equal(graph[2]['@type'], 'ProfessionalService');
+  assert.equal(graph[2].name, 'Amox Photography');
+  assert.equal(
+    graph[2].image,
     'https://amoxphotography.com/images/amox-photography.jpg'
   );
   assert.equal(
@@ -290,7 +299,7 @@ test('buildPageJsonLd generates valid Schema.org structured data for home and mo
     'https://amoxphotography.com/images/amox-photography.jpg'
   );
 
-  const areaServed = graph[1].areaServed as Array<{ name: string }>;
+  const areaServed = graph[2].areaServed as Array<{ name: string }>;
   const servedNames = areaServed.map((a) => a.name);
   for (const city of ['Surdulica', 'Vladičin Han', 'Vranje', 'Leskovac', 'Niš']) {
     assert.ok(servedNames.includes(city), `Missing areaServed city: ${city}`);
